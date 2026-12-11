@@ -10,7 +10,7 @@ En este proyecto se realizó un análisis de 25 clientes, 15 productos y 30 pedi
 
 ## Limpieza de los datos
 
-Antes de realizar el analisis de los datos se llevo a cabo un proceso de limpieza para garantizar la calidad de los datos.
+Antes de realizar el análisis de los datos se llevo a cabo un proceso de limpieza para garantizar la calidad de los datos.
 
 #### Modificaciones realizadas
 
@@ -20,13 +20,13 @@ Antes de realizar el analisis de los datos se llevo a cabo un proceso de limpiez
 
 ## Hallazgos principales
 
-- Clientes de mayor valor: 
+- Clientes de mayor valor: Juan Perez fue el cliente con mayor gasto registrado, superando por casi el doble al segundo puesto.
 
-- Ventas por mes: 
+- Ventas por mes: Marzo y Mayo fueron los meses que registran mayor ganancia. Por el contrario febrero registra significamente menos, se recomienda cambiar la estrategia comercial en este mes para aumentar las ventas.
 
-- Productos con menor demanda: 
+- Productos con menor demanda: Los 3 productos menos vendidos fueron los auriculares Hyperex (1), la webcam Logitech (1) y la RX 7600 (2). Se deberia reconsiderar la cantidad de futuro stock y promoción de estos productos.
 
-- Ranking por categoría: 
+- Ranking por categoría: La categoria 'Placas de video' lidera con diferencia. Esto deja claro que estos productos son el fuerte de la tienda. 
 
 ## Pasos para la ejecución del proyecto
 
